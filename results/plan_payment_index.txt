@@ -1,0 +1,59 @@
+EXPLAIN (ANALYZE, BUFFERS) SELECT * FROM rent.top_models(DATE '2026-11-28');
+
+                                                                                                         QUERY PLAN
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Subquery Scan on top_models  (cost=70.47..70.53 rows=5 width=63) (actual time=1.043..1.052 rows=5 loops=1)
+   Buffers: shared hit=55
+   ->  Limit  (cost=70.47..70.48 rows=5 width=67) (actual time=1.042..1.048 rows=5 loops=1)
+         Buffers: shared hit=55
+         ->  Sort  (cost=70.47..70.50 rows=14 width=67) (actual time=1.041..1.046 rows=5 loops=1)
+               Sort Key: t.revenue_rub DESC, t.times_rented DESC, t.model_id
+               Sort Method: quicksort  Memory: 25kB
+               Buffers: shared hit=55
+               ->  Hash Join  (cost=68.97..70.24 rows=14 width=67) (actual time=1.012..1.027 rows=9 loops=1)
+                     Hash Cond: (m.brand_id = b.brand_id)
+                     Buffers: shared hit=55
+                     ->  Hash Join  (cost=67.85..69.05 rows=14 width=60) (actual time=0.990..1.001 rows=9 loops=1)
+                           Hash Cond: (m.model_id = t.model_id)
+                           Buffers: shared hit=54
+                           ->  Seq Scan on models m  (cost=0.00..1.15 rows=15 width=20) (actual time=0.005..0.008 rows=15 loops=1)
+                                 Buffers: shared hit=1
+                           ->  Hash  (cost=67.68..67.68 rows=14 width=44) (actual time=0.980..0.983 rows=9 loops=1)
+                                 Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                 Buffers: shared hit=53
+                                 ->  Subquery Scan on t  (cost=66.98..67.68 rows=14 width=44) (actual time=0.933..0.977 rows=9 loops=1)
+                                       Buffers: shared hit=53
+                                       ->  GroupAggregate  (cost=66.98..67.54 rows=14 width=44) (actual time=0.933..0.955 rows=9 loops=1)
+                                             Group Key: e.model_id
+                                             Buffers: shared hit=53
+                                             ->  Sort  (cost=66.98..67.01 rows=14 width=25) (actual time=0.913..0.918 rows=12 loops=1)
+                                                   Sort Key: e.model_id
+                                                   Sort Method: quicksort  Memory: 25kB
+                                                   Buffers: shared hit=53
+                                                   ->  Nested Loop  (cost=4.78..66.71 rows=14 width=25) (actual time=0.861..0.906 rows=12 loops=1)
+                                                         Buffers: shared hit=53
+                                                         ->  Hash Join  (cost=4.64..64.44 rows=14 width=25) (actual time=0.854..0.879 rows=12 loops=1)
+                                                               Hash Cond: (i.rental_id = p.rental_id)
+                                                               Buffers: shared hit=29
+                                                               ->  Seq Scan on rental_items i  (cost=0.00..52.77 rows=2677 width=33) (actual time=0.004..0.370 rows=2677 loops=1)
+                                                                     Buffers: shared hit=26
+                                                               ->  Hash  (cost=4.50..4.50 rows=11 width=8) (actual time=0.014..0.014 rows=9 loops=1)
+                                                                     Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                                                     Buffers: shared hit=3
+                                                                     ->  Index Only Scan using ix_payments_paid_at on payments p  (cost=0.28..4.50 rows=11 width=8) (actual time=0.008..0.012 rows=9 loops=1)
+                                                                           Index Cond: ((paid_at >= '2026-11-28 00:00:00+03'::timestamp with time zone) AND (paid_at < '2026-11-29 00:00:00+03'::timestamp with time zone))
+                                                                           Heap Fetches: 0
+                                                                           Buffers: shared hit=3
+                                                         ->  Index Scan using equipment_pkey on equipment e  (cost=0.14..0.16 rows=1 width=8) (actual time=0.001..0.001 rows=1 loops=12)
+                                                               Index Cond: (equipment_id = i.equipment_id)
+                                                               Buffers: shared hit=24
+                     ->  Hash  (cost=1.05..1.05 rows=5 width=15) (actual time=0.018..0.018 rows=5 loops=1)
+                           Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                           Buffers: shared hit=1
+                           ->  Seq Scan on brands b  (cost=0.00..1.05 rows=5 width=15) (actual time=0.011..0.013 rows=5 loops=1)
+                                 Buffers: shared hit=1
+ Planning:
+   Buffers: shared hit=26
+ Planning Time: 1.171 ms
+ Execution Time: 1.118 ms
+(54 rows)

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.sql text eol=lf
+*.md text eol=lf
+*.dbml text eol=lf
+*.svg text eol=lf
+*.txt text eol=lf
+*.docx binary
+*.png binary

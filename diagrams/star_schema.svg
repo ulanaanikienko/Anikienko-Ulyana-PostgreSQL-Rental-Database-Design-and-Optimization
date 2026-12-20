@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="705" viewBox="0 0 1220 705" role="img" aria-labelledby="title description">
+<title id="title">Прокат спортивного инвентаря. Схема mart</title>
+<desc id="description">Одна строка соответствует одному предмету в закрытом договоре. Измерения хранят дату оплаты, сведения об инвентаре, клиенте и сотруднике.</desc>
+<rect width="1220" height="705" fill="#ffffff"/>
+<g id="dim_date">
+<rect x="10" y="12" width="324" height="302" rx="11" fill="#FFFFFF" stroke="#ACC2C7" stroke-width="1.75"/>
+<path d="M 10 64 V 23 Q 10 12 21 12 H 323 Q 334 12 334 23 V 64 Z" fill="#133648" stroke="#133648" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="46" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">dim_date</text>
+<text x="318" y="45" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#D7EAF1">Календарь</text>
+<text x="26" y="99.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">date_key</text>
+<rect x="280" y="77.5" width="42" height="28" rx="5" fill="#FEEACC" stroke="none" stroke-width="1"/>
+<text x="301.0" y="98.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#794202">PK</text>
+<path d="M 23 111.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="138.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">calendar_date</text>
+<rect x="292" y="116.5" width="30" height="28" rx="5" fill="#E7EDF9" stroke="none" stroke-width="1"/>
+<text x="307.0" y="137.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#294978">U</text>
+<path d="M 23 150.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="177.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">year_no</text>
+<path d="M 23 189.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="216.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">quarter_no</text>
+<path d="M 23 228.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="255.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">month_no</text>
+<path d="M 23 267.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="294.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">iso_weekday</text>
+</g>
+<g id="dim_customer">
+<rect x="10" y="399" width="324" height="146" rx="11" fill="#FFFFFF" stroke="#ACC2C7" stroke-width="1.75"/>
+<path d="M 10 451 V 410 Q 10 399 21 399 H 323 Q 334 399 334 410 V 451 Z" fill="#133648" stroke="#133648" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="433" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">dim_customer</text>
+<text x="318" y="432" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#D7EAF1">Клиенты</text>
+<text x="26" y="486.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">customer_key</text>
+<rect x="280" y="464.5" width="42" height="28" rx="5" fill="#FEEACC" stroke="none" stroke-width="1"/>
+<text x="301.0" y="485.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#794202">PK</text>
+<path d="M 23 498.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="525.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">full_name</text>
+</g>
+<g id="dim_equipment">
+<rect x="886" y="51" width="324" height="263" rx="11" fill="#FFFFFF" stroke="#ACC2C7" stroke-width="1.75"/>
+<path d="M 886 103 V 62 Q 886 51 897 51 H 1199 Q 1210 51 1210 62 V 103 Z" fill="#133648" stroke="#133648" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="902" y="85" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">dim_equipment</text>
+<text x="1194" y="84" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#D7EAF1">Инвентарь</text>
+<text x="902" y="138.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">equipment_key</text>
+<rect x="1156" y="116.5" width="42" height="28" rx="5" fill="#FEEACC" stroke="none" stroke-width="1"/>
+<text x="1177.0" y="137.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#794202">PK</text>
+<path d="M 899 150.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="902" y="177.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">inventory_no</text>
+<rect x="1168" y="155.5" width="30" height="28" rx="5" fill="#E7EDF9" stroke="none" stroke-width="1"/>
+<text x="1183.0" y="176.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#294978">U</text>
+<path d="M 899 189.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="902" y="216.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">model_name</text>
+<path d="M 899 228.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="902" y="255.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">brand_name</text>
+<path d="M 899 267.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="902" y="294.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">category_name</text>
+</g>
+<g id="dim_employee">
+<rect x="886" y="380" width="324" height="185" rx="11" fill="#FFFFFF" stroke="#ACC2C7" stroke-width="1.75"/>
+<path d="M 886 432 V 391 Q 886 380 897 380 H 1199 Q 1210 380 1210 391 V 432 Z" fill="#133648" stroke="#133648" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="902" y="414" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">dim_employee</text>
+<text x="1194" y="413" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#D7EAF1">Сотрудники</text>
+<text x="902" y="467.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">employee_key</text>
+<rect x="1156" y="445.5" width="42" height="28" rx="5" fill="#FEEACC" stroke="none" stroke-width="1"/>
+<text x="1177.0" y="466.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#794202">PK</text>
+<path d="M 899 479.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="902" y="506.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">staff_no</text>
+<rect x="1168" y="484.5" width="30" height="28" rx="5" fill="#E7EDF9" stroke="none" stroke-width="1"/>
+<text x="1183.0" y="505.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#294978">U</text>
+<path d="M 899 518.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="902" y="545.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">full_name</text>
+</g>
+<g id="fact_rentals">
+<rect x="448" y="79" width="324" height="419" rx="11" fill="#FFFFFF" stroke="#ACC2C7" stroke-width="1.75"/>
+<path d="M 448 131 V 90 Q 448 79 459 79 H 761 Q 772 79 772 90 V 131 Z" fill="#006B62" stroke="#006B62" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="464" y="113" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">fact_rentals</text>
+<text x="756" y="112" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#E1F7F1">Прокат</text>
+<text x="464" y="166.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">rental_id</text>
+<rect x="718" y="144.5" width="42" height="28" rx="5" fill="#FEEACC" stroke="none" stroke-width="1"/>
+<text x="739.0" y="165.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#794202">PK</text>
+<path d="M 461 178.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="464" y="205.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">equipment_key</text>
+<rect x="718" y="183.5" width="42" height="28" rx="5" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="739.0" y="204.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#09594B">FK</text>
+<rect x="671" y="183.5" width="42" height="28" rx="5" fill="#FEEACC" stroke="none" stroke-width="1"/>
+<text x="692.0" y="204.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#794202">PK</text>
+<path d="M 461 217.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="464" y="244.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">date_key</text>
+<rect x="718" y="222.5" width="42" height="28" rx="5" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="739.0" y="243.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#09594B">FK</text>
+<path d="M 461 256.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="464" y="283.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">customer_key</text>
+<rect x="718" y="261.5" width="42" height="28" rx="5" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="739.0" y="282.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#09594B">FK</text>
+<path d="M 461 295.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="464" y="322.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">employee_key</text>
+<rect x="718" y="300.5" width="42" height="28" rx="5" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="739.0" y="321.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#09594B">FK</text>
+<path d="M 461 334.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="464" y="361.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">method</text>
+<path d="M 448 373.0 h 324" fill="none" stroke="#9BB8BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="464" y="400.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">billed_days</text>
+<path d="M 461 412.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="464" y="439.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">daily_rate</text>
+<path d="M 461 451.0 h 298" fill="none" stroke="#D7E1E3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="464" y="478.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#142E3B">revenue</text>
+</g>
+<g id="relations">
+<path d="M 334 92 H 373.0 Q 384.0 92 384.0 103 V 226 Q 384.0 237 395.0 237 H 448" fill="none" stroke="#326B77" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="334" cy="92" r="5" stroke="white" stroke-width="1.25" fill="#326B77"/>
+<circle cx="448" cy="237" r="5" stroke="white" stroke-width="1.25" fill="#326B77"/>
+<text x="344" y="82" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#133648">1</text>
+<text x="438" y="227" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#133648">0..N</text>
+<path d="M 334 479 H 373.0 Q 384.0 479 384.0 468 V 287 Q 384.0 276 395.0 276 H 448" fill="none" stroke="#326B77" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="334" cy="479" r="5" stroke="white" stroke-width="1.25" fill="#326B77"/>
+<circle cx="448" cy="276" r="5" stroke="white" stroke-width="1.25" fill="#326B77"/>
+<text x="344" y="469" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#133648">1</text>
+<text x="438" y="266" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#133648">0..N</text>
+<path d="M 772 198 H 825.0 Q 836.0 198 836.0 187 V 142 Q 836.0 131 847.0 131 H 886" fill="none" stroke="#326B77" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="772" cy="198" r="5" stroke="white" stroke-width="1.25" fill="#326B77"/>
+<circle cx="886" cy="131" r="5" stroke="white" stroke-width="1.25" fill="#326B77"/>
+<text x="782" y="188" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#133648">0..N</text>
+<text x="876" y="121" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#133648">1</text>
+<path d="M 772 315 H 825.0 Q 836.0 315 836.0 326 V 449 Q 836.0 460 847.0 460 H 886" fill="none" stroke="#326B77" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="772" cy="315" r="5" stroke="white" stroke-width="1.25" fill="#326B77"/>
+<circle cx="886" cy="460" r="5" stroke="white" stroke-width="1.25" fill="#326B77"/>
+<text x="782" y="305" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#133648">0..N</text>
+<text x="876" y="450" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#133648">1</text>
+</g>
+<g id="legend">
+<path d="M 10 591 H 1210" fill="none" stroke="#D7E1E3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="275" y="614" width="42" height="28" rx="5" fill="#FEEACC" stroke="none" stroke-width="1"/>
+<text x="296.0" y="634.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#794202">PK</text>
+<text x="327" y="635" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#133648">Первичный ключ</text>
+<rect x="533" y="614" width="42" height="28" rx="5" fill="#DBF0E9" stroke="none" stroke-width="1"/>
+<text x="554.0" y="634.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#09594B">FK</text>
+<text x="585" y="635" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#133648">Внешний ключ</text>
+<rect x="768" y="614" width="30" height="28" rx="5" fill="#E7EDF9" stroke="none" stroke-width="1"/>
+<text x="783.0" y="634.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#294978">U</text>
+<text x="808" y="635" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#133648">Уникальное поле</text>
+<text x="610" y="682" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#133648">Одна строка fact_rentals соответствует одному предмету в закрытом договоре. Дата факта — день оплаты.</text>
+</g>
+</svg>

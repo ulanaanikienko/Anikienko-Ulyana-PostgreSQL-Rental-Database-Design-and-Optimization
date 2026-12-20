@@ -1,0 +1,55 @@
+// Этот файл описывает структуру таблиц для dbdiagram.io.
+// Полный набор проверок целостности приведен в SQL-скриптах проекта.
+
+Table mart.dim_date {
+  date_key integer [pk, not null]
+  calendar_date date [not null, unique]
+  year_no integer [not null]
+  quarter_no integer [not null]
+  month_no integer [not null]
+  iso_weekday integer [not null]
+  Note: 'Календарь'
+}
+
+Table mart.dim_equipment {
+  equipment_key integer [pk, not null]
+  inventory_no text [not null, unique]
+  model_name text [not null]
+  brand_name text [not null]
+  category_name text [not null]
+  Note: 'Инвентарь'
+}
+
+Table mart.dim_customer {
+  customer_key integer [pk, not null]
+  full_name text [not null]
+  Note: 'Клиенты'
+}
+
+Table mart.dim_employee {
+  employee_key integer [pk, not null]
+  staff_no text [not null, unique]
+  full_name text [not null]
+  Note: 'Сотрудники'
+}
+
+Table mart.fact_rentals {
+  rental_id bigint [not null]
+  equipment_key integer [not null]
+  date_key integer [not null, note: 'Дата оплаты по московскому времени']
+  customer_key integer [not null]
+  employee_key integer [not null]
+  method text [not null]
+  billed_days integer [not null]
+  daily_rate numeric(10,2) [not null]
+  revenue numeric(14,2) [not null, note: 'Вычисляется как billed_days × daily_rate']
+  indexes {
+    (rental_id, equipment_key) [pk]
+  }
+  Note: 'Прокат'
+}
+
+Ref: mart.dim_date.date_key < mart.fact_rentals.date_key
+Ref: mart.dim_equipment.equipment_key < mart.fact_rentals.equipment_key
+Ref: mart.dim_customer.customer_key < mart.fact_rentals.customer_key
+Ref: mart.dim_employee.employee_key < mart.fact_rentals.employee_key

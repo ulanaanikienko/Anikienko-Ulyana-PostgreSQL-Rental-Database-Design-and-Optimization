@@ -1,0 +1,21 @@
+rental_id | status
+-----------+--------
+      2074 | active
+(1 row)
+
+UPDATE 1
+ inventory_no |       issued_at        |      returned_at       | daily_rate | billed_days | line_rub
+--------------+------------------------+------------------------+------------+-------------+----------
+ INV-0024     | 2026-11-29 13:42:00+03 | 2026-12-01 09:00:00+03 |     450.00 |           2 |   900.00
+ INV-0053     | 2026-11-29 13:47:00+03 | 2026-11-29 15:47:00+03 |     400.00 |           1 |   400.00
+(2 rows)
+
+INSERT 0 1
+UPDATE 1
+SET CONSTRAINTS
+ rental_id | status | method | paid_rub
+-----------+--------+--------+----------
+      2074 | closed | card   |  1300.00
+(1 row)
+
+ROLLBACK
