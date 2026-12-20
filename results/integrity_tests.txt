@@ -1,0 +1,5 @@
+BEGIN
+SET CONSTRAINTS
+DO
+psql:sql/09_integrity_tests.sql:137: NOTICE:  Тарификация и стык интервалов проверены. Все 15 нарушений отклонены.
+ROLLBACK

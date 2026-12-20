@@ -1,0 +1,87 @@
+// Этот файл описывает структуру таблиц для dbdiagram.io.
+// Полный набор проверок целостности приведен в SQL-скриптах проекта.
+
+Table rent.categories {
+  category_id integer [pk, increment, not null]
+  category_name text [not null, unique]
+  Note: 'Категории'
+}
+
+Table rent.brands {
+  brand_id integer [pk, increment, not null]
+  brand_name text [not null, unique]
+  Note: 'Бренды'
+}
+
+Table rent.models {
+  model_id integer [pk, increment, not null]
+  category_id integer [not null]
+  brand_id integer [not null]
+  model_name text [not null]
+  base_rate numeric(10,2) [not null]
+  indexes {
+    (brand_id, model_name) [unique]
+  }
+  Note: 'Модели'
+}
+
+Table rent.equipment {
+  equipment_id integer [pk, increment, not null]
+  model_id integer [not null]
+  inventory_no text [not null, unique]
+  Note: 'Инвентарь'
+}
+
+Table rent.customers {
+  customer_id integer [pk, increment, not null]
+  full_name text [not null]
+  phone text [not null, unique]
+  Note: 'Клиенты'
+}
+
+Table rent.employees {
+  employee_id integer [pk, increment, not null]
+  full_name text [not null]
+  staff_no text [not null, unique]
+  Note: 'Сотрудники'
+}
+
+Table rent.rentals {
+  rental_id bigint [pk, increment, not null]
+  customer_id integer [not null]
+  employee_id integer [not null]
+  created_at timestamptz [not null]
+  status text [not null]
+  Note: 'Договоры'
+}
+
+Table rent.rental_items {
+  rental_id bigint [not null]
+  equipment_id integer [not null]
+  issued_at timestamptz [not null]
+  due_at timestamptz [not null]
+  returned_at timestamptz [note: 'NULL до фактического возврата']
+  daily_rate numeric(10,2) [not null]
+  indexes {
+    (rental_id, equipment_id) [pk]
+  }
+  Note: 'Выдачи'
+}
+
+Table rent.payments {
+  payment_id bigint [pk, increment, not null]
+  rental_id bigint [not null, unique]
+  paid_at timestamptz [not null]
+  method text [not null]
+  amount numeric(14,2) [not null]
+  Note: 'Оплаты'
+}
+
+Ref: rent.categories.category_id < rent.models.category_id
+Ref: rent.brands.brand_id < rent.models.brand_id
+Ref: rent.models.model_id < rent.equipment.model_id
+Ref: rent.customers.customer_id < rent.rentals.customer_id
+Ref: rent.employees.employee_id < rent.rentals.employee_id
+Ref: rent.rentals.rental_id < rent.rental_items.rental_id
+Ref: rent.equipment.equipment_id < rent.rental_items.equipment_id
+Ref: rent.rentals.rental_id - rent.payments.rental_id
